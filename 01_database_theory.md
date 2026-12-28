@@ -1,6 +1,4 @@
-# Database Guide: Theory
-
-Companion file: `02_database_practical.md`
+# Database Guide: 
 
 ## Contents
 1. Fundamentals
