@@ -1,6 +1,4 @@
-# Database Guide: Practical
-
-Labs use PostgreSQL, MongoDB and Redis in Docker. Passwords shown are for local practice only.
+# Database Guide: 
 
 ## Lab 0: Setup
 
@@ -299,30 +297,4 @@ db.orders.aggregate([
 db.orders.find({ status: "PAID" }).explain("executionStats")
 ```
 
-## Lab 11: Redis
 
-```bash
-docker run --name redis -d redis:8
-docker exec -it redis redis-cli
-```
-
-```text
-SET session:101 "asha" EX 3600
-GET session:101
-TTL session:101
-INCR page:home:views
-ZADD leaderboard 90 asha 80 ravi
-ZREVRANGE leaderboard 0 2 WITHSCORES
-```
-
-## Practice tasks
-1. Find the top selling product by quantity.
-2. Find each customer's latest order using `ROW_NUMBER()`.
-3. Add a `payments` table with suitable constraints.
-4. Write a function that cancels an order and restores stock only once.
-
-## Cleanup
-
-```bash
-docker rm -f pg mongo redis
-```
