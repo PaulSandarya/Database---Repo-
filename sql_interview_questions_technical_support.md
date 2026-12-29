@@ -1,7 +1,5 @@
 # SQL Interview Questions for Technical Support Roles
 
-220 questions with short answers. Syntax is standard SQL or MySQL unless noted.
-
 **Sample tables used in the queries**
 
 - `customers(customer_id, name, email, city, created_at)`
@@ -718,8 +716,3 @@ State what happened, how it affects them, what is being done and when they will 
 
 ---
 
-## Interview Tips
-
-- Practise joins, `GROUP BY`, `HAVING` and `NULL` handling first.
-- In scenario answers, explain what you would check before changing anything.
-- If you do not know a database-specific command, say so and explain how you would find it.
