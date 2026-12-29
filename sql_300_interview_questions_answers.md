@@ -1,8 +1,4 @@
-# SQL Developer & Full Stack: 300 Interview Questions & Answers
-
-A comprehensive, structured technical guide covering SQL Fundamentals, Joins, Subqueries & CTEs, Window Functions, Indexing & Query Optimization, Transactions & Concurrency, Database Design, Stored Procedures/Triggers, PostgreSQL & MySQL Internals, Security, and Real-World Scenarios.
-
----
+# SQL Developer & Full Stack: 
 
 ## Table of Contents
 
